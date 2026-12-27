@@ -1,0 +1,5 @@
+Owner: Neon.
+# 8.4 -> 8.8 type 2 in 271 frames (was 451f, saves 180f!) via R=5 Zero-Page Door (9=0x24 at x=735, sy=-11, camy=80)
+# Verified in libfast from all.bk2 frame 35374; still ~30-50f optimizable in the col 45->46 climb.
+room 8.4 | neon | ZP door R=5 9=0x24 -> 8.8 type 2 (271f, -180f)
+play R*36 RB*23 R RB*33 R*19 RB*3 R*44 RB*6 R*8 L .*16 R L R L*2 R .*2 L .*5 L .*2 L R*2 L*2 .*3 B*3 R .*3 R .*3 R .*3 R .*3 R . L*2 D .*8 D*5 L*2 R*9 .*8

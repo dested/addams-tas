@@ -1,0 +1,232 @@
+# cut from /w/lab/new/all.bk2
+room 0.0 | theirs | title screen and first room
+load 
+play .*98 S*4 .*72 S .*79 S .*105 S .*59 S .*124 U*48 UL*27 U*34 .*36 L*110 UL*27 U UL UR
+room 0.8 | theirs | 
+load R*35 DR R*48
+play R*4 RB*8 R*14 RB*14 LB*2 RB*7 LB*5 B LB B LB B LB B LB B LB B L U UL U UL U UL U*7
+room 0.1 | theirs | 
+load U*20 .*30 L*10 . U*20 UR*4
+play UR
+room 0.8 | theirs | 
+load UR*8 R*75
+play R*13 RB*2 R*23 L*2 LR L*2 LR L*18 UL*15 UR*2 UL UR
+room 0.0 | theirs | 
+load UR*8 R*75 RB*2
+play RB*7 R*17 RB*6 LRB LB RB*4 R*2 LR L R*3 LR L*11 LB RB*2 LB RB*7 R*4 LR L R*6 LR L*7 LB*10 L*8 R*2 L*4 UL*7 UR
+room 6.0 | theirs | 
+load UR UL*30 UR*3 R*170
+play R*44 RB*16 R*25 RB*33 R*28 RB*3 R*12 RB*5 R*24 RB*13 R*16 RB*5 R*24 RB R*27 RB*6 R*63 RB*29 R*20 RB*7 R*99 RB*5 R*25 RB*4 R*52 RB*3 R*18 DR*2 R*15 RB*2 R*9 L .*3 R*28 RB R*15 RB*4 R*44 RB R*38 RB*4 R*27 RB R*45 RB*10 R*6 RB*2 R*34 RB*5 R*37 RB*5 R*79
+room a.0 | theirs | 
+load R*22 RB*3 R*105
+play R*7 RB*10 R*59 L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R*16 RB*9 R*37 RB*3 R*8 URY R*14 RB*33 R*70 RB*7 R RB*38 R*57 RB*6 R*5 RB*7 R*18 RB*11 R*25 RB*4 R*24 RB*3 R*26 RB*14 R*33 RB*7 R*33 RB*8 R*15 RB*2 B LB*6 B RB*8 R*19 RB*9 R*14 RB*2 R*18 RB*8 R*24 RB*22 R*24 RB B .*5 R . R . R*13 RB*7 R*9 L R L R L R L R L R L R L R*29 D . X*15 .*7 R*11 RB*15 R*6 .*2 L*5 LY L*2 .*2 R*16 L*8 R*10 . R LR L R . R . R . R . R*2 . R .*4 DX .*12 l DB .*7 R*20 RB*4 R*54 RB*9 R*12 LR L .*8 R*50
+room 6.2 | theirs | 
+load R*20 RB*5 R*4 RB R*29 RB*2 R*10 .*19 R*36
+play R*22 RB*2 R*53 RY R*48 RB*6 R*5 URY R*44 RB*8 R*55 RB R*34 RB*6 R*93 RB*2 R*44 RB*5 R*44 RB*6 R*10 RB*29 R*7 RB*7 R*45 RB R*8 RB*11 R*35 RB*9 R*2 L .*6 R*35 .*2 R . R . R . R . R . R . R B RB B RB B RB B RB B RB B RB B RB B RB B RB B R B RB B RB . R . R .*2 R .*2 R L*2 R*15 L*2 R*5 L*3 R*7 RY*2 R*4 RB R*5 RY R*17 .*5 R .*5 R .*5 R*2 RB*7 R*19 RB*13 R*22 RB*9 R*37 RY R*31 RY R RY R*30 RB*9 R*7 RY R*7 URY R*7 URY R*8 RB*2 R URY R*37
+room a.2 | theirs | 
+load R*130
+play R*29 RB*33 R*44 RB*2 B*5 RB .*7 R .*7 R .*5 R*57 RB*10 R*20 RB*7 R*14 L*2 R*24 RB*9 R*49 RB*10 R*47 RB R*29 RB*8 R*8 URY R*34 RB*10 R RB*9 R*16 .*4 B RB B*5 RB .*7 R .*6 B RB*2 B*7 RB*6 R*27 .*5 R .*5 R*4 URY RB*2 UYB B*6 R . B*4 RB*3 B*2 .*3 R*3 .*5 R*3 .*5 R*36 DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R*3 RB*5 R*5 RB*18 R*9 RB*10 R*32 RB*3 R*77 RB*7 R*20 RB R*23 RB R*17 RB*2 R*8 RB*4 R*15 RB*3 R*40
+room 6.4 | theirs | 
+load R*125
+play R*7 L LB LRB RB*2 LRB LB LRB RB*2 R LR L R*6 RB*18 R*2 RB*4 R*9 . R . R*6 RB*2 R*21 RB*5 R*41 RB*2 R*20 RY R*2 RY R*46 RB*2 R*16 RY R*2 RY R*11 RB*2 R*22 RB*9 R*8 RY R*13 L*2 R*5 RB*7 R*12 RY R*12 RB*15 R*38 RB*16 R*14 RB*10 R*3 RB*11 R*22 RB*13 R*16 RB R*51 .*5 R*2 RB R*24 RB R*33 RB R*19 RB R*20 RB R*28 RB R*8 RY R*6 RB R*48 RB*7 R*30 L*2 R*8 . R . R . R . R*13 D*3 R*9 RB*6 R*15 RB R*15 RB R*18 RB R*13 RY R*79 RB R*13 RB R*58
+room a.4 | theirs | 
+load R*12 RB R*118
+play R*3 .*5 R*3 RB*2 B*5 RB*2 R*9 RB*2 R*15 URY*2 R*22 URY R*11 URY R*3 RB*6 R*32 RB*2 R*12 URY R URY R*78 RB*36 R*7 RB*4 R*48 RY R*19 .*7 R .*2 B*5 RB B*3 . B*3 RB B*6 . R .*5 R*37 RB*7 R*43 DR*2 R*15 RB*9 R*99 RB*2 R*53 RY R*3 URY R*2 URYB RB*6 R URY R*28 RY*2 R*2 URY R*2 URYB RB*8 R*56 RY RB*5 R*6 URY R*23 RB*4 R*12 URY R*13 RB R*41 URY R*2 RB*2 R RB*9 R*37 URY R*5 RB*2 R*28 URY R*2 URY R RB*5 R*11 UR*23
+room d.0 | theirs | 
+load UR*32 .*8 R*92
+play R*36 RB*7 R*49 RB*6 R*9 RB*5 RY R*2 RY R RB*8 R*3 RB*5 R*11 URY R*8 URY R*47 RB*6 R*6 RB*10 R RB*9 R*14 URY R URY R*11 RB*11 R*11 RB*13 R*36 RB*5 R*4 RB*10 R*69 RY R*10 RB*4 R*21 RY R*29 RY R*29 RB*21 R*8 RB*18 R*5 RB*4 R*16 RB*18 R*10 URY*2 R*39 RB R*51 RB*8 R*59 URY*2 R*27 RB*13 R*2 RY R*62
+room d.1 | theirs | 
+load R*72
+play R*39 RB*10 RYB RB*5 R*21 RY R*9 RY R RB*9 R*29 RB*20 R*3 RY R*7 URY R URYB RB*2 R*7 URY R*15 RY R RY RB*8 R*21 RY R RY R*37 RY R*7 RB*14 R*9 RB*16 R*9 URY RB URYB RB*8 R*25 RY R*11 RB*5 R*7 URY R URY R*4 RB*5 R*13 RB*4 R*26 URYB RB*4 R*4 RY R*2 RB*5 R*7 RB*2 R*29 RB*8 R*2 RY R*8 RB*10 R*4 RY R*26 RB*6 R*8 RY R*20 RB R*41 RB*3 R*2 RY R*11 URY R URY R*9 URY R*10 RY R*8 URY R*14 RY R*43 URY*3 R*2 RB*5 R*28 RY R*6 URYB RB*4 R*3 RY*2 R*27 RY R*7 RY R*6 URY R*3 RY R*3 RB*4 R*42
+room d.2 | theirs | 
+load R*71
+play R*35 RY R*17 RY R*11 RB*9 R*4 RY R*21 RB*28 R*14 RB*2 R*18 RY R*23 RB*4 R*74 RB*10 R*16 RY R*11 RY R*2 RY R*22 RY R RB*8 R*24 RY R*16 RB*13 R*26 RB*5 R*25 RB*8 R*10 RB*6 R*20 RB*4 R*25 RB*6 R*40 RB*13 R*14 RB*48 RYB*2 RB*2 R*17 RB*6 R*49 L*6 R*2 . R . R . R . R . R . UR U UR U
+room d.3 | theirs | 
+load U*7 UR*41 U*3 .*4 R*8 .*5 R*31
+play R*50 L*45 LB L*26 R*4 RB*5 B*2 .*12 R*11 L R L R L R L R L R L R L R L R L R L RB LB RB LB RB LB RB LB RB LB RB LB RB LB RB LB RB LB RB LB RB L R L R L R L R*16 RB*16 B*4 RB*13 R*25 L*14 LB*30 RB*12 R*12 L R L R LB RB LB RB LB R*21 L*94 R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R*20 RB*10 R*6 RB*8 R*6 L*11 .*18 R L .*2 R L .*30 B*6 .*4 R*10 .*19 L .*71 B*13 .*18 L R*30 L*84 R*14 RB*2 R*31 L*115 R*25 .*15 L*85 R*19 RB*2 R*11 L*81 R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R*3 RB*8 B*2 .*40 RB R*16 RB*9 B*8 .*32 B .*22 LRB RB*9 R*20 L*7 .*23 B .*12 R*3 RB*10 R*14 .*14 L*11 .*72 LR*137 R*26 RB*2 R*7 .*27 L*14 .*2 B*2 .*4 B*6 .*3 R*17 L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . L . R . R . R . R .*3 L*76 R*2 L*42 .*3 R*10 DR R DR R DR R DR R DR*2 D*7 DR*2 RB DRB RB DRB RB DRB RB DRB RB*2 R*22 L .*11 B*15 .*36 R*5 RB*5 R*26 L*29 .*37 D*38 DB*7 B*5 .*8 R*11 .*23 L*8 .*15 R*6 .*15 L .*12 D*12 .*10 R RB*2 R*7 L*3 .*18 D*30 .*60 L*9 B*34 RB*10 R*2 L*53 LB*5 L*9 R*41 L*40 R*24 L*22 .*28 B*8 .*16 B*6 .*6 R*8 L*11 R .*57 B*5 .*221 D*26 R .*6 R .*4 R .*4 R .*4 R .*4 R .*6 R .*25 B*9 .*45 D*3 .*5 D .*7 D .*7 D .*7 D .*7 D .*7 D .*9 D .*5 D .*5 R .*8 R .*14 R .*15 B*4 .*28 r . r . r . R*4 RB*5 R*24 RB*39 R*13 UR*13
+room d.8 | theirs | 
+load UR U*28 .*44 U*17 UR*29 U*4 .*21
+play .*76 B*12 .*8 R*15 RB*14 R*3 .*9 Y*16 . L . L*17 R*54
+room d.9 | theirs | 
+load R*69
+play R*26 L*2 R*11 UR*4
+room 0.0 | theirs | 
+load UR*25 U*32 .*4 R*11 .*6 B*8 .*61 R*14
+play R*5 RB*2 R*4 RB*19 R*8 UR*13
+room 7.0 | theirs | 
+load UR*11 U*5 URB*8 UR*37 U*3 .*23 L*26 .*9 L*6 .*26 L*16 R*3
+play R RB*4 R*32 RB*10 R*40 RB*6 R*3 URY R*12 .*7 R .*5 URY RY RB B*3 RB B*6 . R .*7 R .*5 RB*17 R*5 RB*7 R*16 .*7 R .*7 R B*7 RB B*2 .*5 R*30 RB*5 R*12 RB*9 LB*2 RB*9 R*10 . R . R*5 .*7 R*4 . B*6 RB .*7 R .*7 R .*7 R .*2 Y .*3 Y R Y .*6 RB*13 R*17 .*7 R .*4 B RB B*7 RB B*2 .*5 R .*7 R .*7 R .*3 B*5 RB B*7 RB B*5 RB*25 R*9 RB*9 R*27 RB*11 R*30 RB*4 R*23 URY R*5 .*5 R*9 RB*10 R*24 RB*27 R*22 RB*13 R*17 L .*2 R*48 RB*2 R*25 UR*7
+room 7.7 | theirs | 
+load UR*18 R*80
+play R*14 UR*32
+room 7.3 | theirs | 
+load UR*3 R*32 RB*38 R UR*18 UL*10
+play UL
+room 7.e | theirs | 
+load UL*10 UR*2 URB*3 RB*6 R*19 L*18 LR*2 L*41
+play L*16 RB*19 .*4 B RB B*5 RB ULB*2 URB*10 UR*2 U*9 B*9 .*2 UB B*9 .*2 UB B*9 .*2 UB B*9 .*2 UB B*9 .*2 UB B*8 .*2 UB B*9 .*8 L*12 R*2 UL*4 UR
+room 7.4 | theirs | 
+load U*11 .*48 R*3 UR*2 U*8 .*9 R*20
+play R*11 RA*4 R*35 RA*14 R*14 L .*3 RA*3 R*14 UR*35 URB*6 UR R*41 RA*3 LA*2 RA A*5 RA A RA A R . R . R . R . R . R*11 RA*11 R*38 RA*9 R*13 L*2 R*7 .*7 R*17 .*5 RA A*7 RA*7 R*23 UR*3 R*5 RA*7 R*39 RA*8 R*51 RA*13 URYA RA*4 R*19 URY R*11 RA*2 URYA RA*7 R URY R*6 UR*17 UL*2 ULR UL ULR UL UR*3 UL
+room 7.9 | theirs | 
+load UR*14 URB*4 RB*3 R*29 D*10 . R*35 RB*2 R*30 L*4 LB*4
+play LB*12 L*19 R*2 L*3 R*2 L R*2 RB*8 R*13 L UY . UY R UY R UY l UY . UY L*9 R*33 RB LRB LB*3 L*6 UL*18 U UL U UL UR*2 UL*7 U UL U*4 UL*7 U UR
+room 0.0 | theirs | 
+load U*6 .*12 L*3 UL*4 U UR*42 URB*6 UR*3 R*2 .*6 L*7 .*70
+play RB R*18 L*2 R*19 UL
+room 5.0 | theirs | 
+load UL*6 UR*20 R*110 LR*2 L*41
+play L*74
+room 5.1 | theirs | 
+load L*66
+play L*13 LB*7 L*8 LB*6 L*17 LB*2 ULYB LB ULYB LB*3 ULYB LB*2 L*2 LB L*3 LB*7 L*49 UL*22 UR
+room 5.3 | theirs | 
+load UR*33 U*5 .*18 R*45
+play R*21 RB*8 R*14 RB*59 R*40 RB*4 R*11 RB*4 URB*3 UR*14 URY R*20 RB*6 R*17 L*4 R*3 RB*8 R*63 RY R*14 RY R*12 RY R*8 RB*2 R*15 RYB RB*10 R*44 RY R*5 RB*19 R*43 RB R*29 RB*2 R*23 RYB RB*8 R*66 RB*4 R*34 RY R*4 RB*7 R RY R*41 RB*8 R*26 RY R*2 RY R*8 RB R*3 RY R*29 RY R*8 RB R*21 RB*6 R RY R*27 RsY R*2 RsY R*15 RY RB*7 R*26 RB*9 R*21 RB*17 LB*4 RB*28 R*53
+room 5.4 | theirs | 
+load R*68
+play R*31 URY R*38 RB R*20 RB*3 R*25 RB*3 R*25 RB*5 R*22 RB*6 R*30 RB*2 R*63 URY R*45 RY R*32 RB R*35 RB R*41 RY R*30 RY R*31 RB R*19 RY R*3 RB*7 R*89 RB*7 R*17 RB*4 R*25 RB*3 R*24 RB*3 R*68 RB*19 R*61 RB*12 R*33 RB*4 R*116
+room 5.5 | theirs | 
+load R*68
+play R*12 RB*27 R*5 RY R*4 RB*3 R*70 RB*6 R*41 RB*2 R*71 RB*5 R*16 RB*37 R*77 RB*3 R*19 RB*2 R*22 RB R*82 RB*3 R*29 RB*4 R*60 RB*2 R*13 RB*2 R*13 RY R*16 RB*6 R*26 RB*3 R*11 RB*4 R*34 RB*3 R*50 RB*11 R*13 RB*10 R*28 RB*3 R*26 RB*5 R*42 RY R RB R*26 RB*6 R*9 RB*10 R*33
+room 5.6 | theirs | 
+load R*22 RB*47
+play RB*13 R*14 RB*35 R*4 RB*4 R*45 RB*29 R*30 RB*30 R RB*4 R*3 URY R URY R*31 L*4 R*4 RB LB RB*7 R*52 RB R*36 RB*3 R*22 RB*9 R*58 L*4 R*3 RB*3 B*5 RB R*16 RB*7 B*4 RB LB*6 RB*10 B*3 RB*12 R*4 RB*2 R*43 RB*11 R*47 RB*15 R*58 RB R*25 RY R RB R*25 L*4 R*3 RB*9 R*7 . R . R . R . R L*4 R*4 RB*19 R*26 RB R*28 RB*5 R*45 RB*5 R*53 RB*2 R*24 RB*7 R*26 URY R*4 RB*6 R*56
+room 5.7 | theirs | 
+load R*68
+play R*3 RB*6 R*20 URY*2 R*7 RB*19 R*61 RB R*26 RB R*41 RB*9 R*54 RB*7 R*42 RB*2 R*16 URYB*2 RB*3 R*48 RB*20 R*16 RB*13 R*12 RB*6 RY R*162 RB R*44 RB*23 R*41 RB*105 R*34 UR*8
+room 5.9 | theirs | 
+load UR*45 R RB*47 R*45
+play DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R DR R L*8 .*24 LR*9 R*18 RB*9 R*3 L*23 R*5 L*2 LY*7 L*12 R*22 RB*16 LB RB LB RB LB RB LB R L R L R L . L LR L LR L LRY LY LRY .*11 R*76 L*32 .*79 S .*75 S .*2 s . s
+room 4.a | theirs | 
+load .*129
+play . L*34 .*4 L UL*6 U*3 UR
+room 0.0 | theirs | 
+load U*28 .*91 R*39
+play RB*2 R*11 RB LB*2 RB*6 R*9 UR*7 ULR UL UR*4
+room 5.0 | theirs | 
+load UR*30 URY*2 RY*4 R*143
+play R*9 RB R*61
+room 5.2 | theirs | 
+load R*2 RB*32 R*34
+play R*13 RB*24 R*29 RB*10 URYB RB*5 R*2 URY R*27 RY R*13 RB*9 R*6 RB*8 R*3 RY R*5 RY R*25 LR L . D*2 .*6 D .*17 D
+room 9.0 | theirs | 
+load .*10 L*15 LB L*82 LB L*18 R RB LB RB*2 LB L*12
+play L*7 R*9 L*13 R*2 L R*6 . R*10 DR R*9 LR L R*15 l . l . L*14 LB*3 L*21 R*2 L*8 R*18 RB*4 R*23 L*2 R*2 LR L R*10 l .*2 L*14 LB*2 L*22 R*2 L*2 R*2 L*15 .*2 R*10 DR R*8 LR L R*14 LR L LR L*4 .*3 R*4 . R . RB B RB B RB B Br B*9 RB*15 R*20
+room 9.2 | theirs | 
+load R*78
+play RB*5 R*24 L*2 R*23 L*2 R*15 L*2 RB*6 LRB LB RB*11 R*10 RB*8 R*52 RB*2 R*68 RB*4 R*34 RB R*78 RB*9 R*57 RB R*109 RB*7 R*48 RB*15 R*26 DR*2 R*3 RB*7 R*46 RB*6 R*22 RB*6 R*14 RB*2 R*32 L*2 R*10 LR L R*8 RB*2 R*12 RB*46 R RB*2 R*11 L*2 R*33 DR*3 R*35 RB*6 R*49 RB*8 R*4 L*2 R*22 LR L R*14 DR*2 R*3 RB*5 R*44
+room 9.3 | theirs | 
+load R*73
+play R*3 RB*7 R*21 L*2 R*13 RB*4 R*15 L .*13 R*3 RB*3 R*22 .*3 R*2
+room 9.4 | theirs | 
+load R*19 .*58
+play R*8 .*2 R*17 RB*4 R*14 L*2 R*23 L*2 R*7 RB*3 LB*5 L*3 .*3 R*12 DR*10 R*65 RB*5 R*16 L*2 R*5 LR L LR L LR L LR R*16 DR*4 R*12 DR*16 R*14 LR L R*8 .*2 B*2 LB*6 B*5 R*32 RB*5 R*35 DR R*15 RB R*33 RB R*26 RB*7 R*35 RB*7 R*28 RA R*20 RA*31 R*31 L*2 R . R . R . R . R . R . R . R . R . R . R . R . RA A RA A R*27 RA*2 R*64 RA*6 R*26 L*2 R*9 L*4 R*6 RA*48 R RA*5 R*64 RA*39 R*11 RA*7 R*36 RA R*24 RA*2 R*37 RA*8 R*25 L*2 R*23 L*2 R*15 RA*4 R*58
+room 9.a | theirs | 
+load R*19 RA*3 R*30 RA*6 R*19
+play R*5 RA*29 R*13 RA R*20 RA*7 R*30 RA*4 R*48 RA*10 R*41 RA*7 R*43 RA*9 R*44 RA*18 R*46 DR*12 R*36 RA*6 LA*2 RA*10 R*13 L*2 R*12 L*6 R*4 RA*4 LA A LA . L . L . L . L . L . L . L*2 R*2 L*2 . L R*39 L .*9 D*29 DB .*4 R . R*2 RB R*26 RA R*17 RA R*44 RB*7 R*51 RA*7 R*5 L*2 R*8 LR L X .*2 D .*3 D*4 . R*24 L*6 LR*12 LRX LR*3 L*3 R*2 L R*35 RB B .*2 L*14 R L R L R L R L R L R L R L R L R L R L R L R L R L R L R L R*2 L*2 R*9 L*2 R . R . R . R . R . R . R . R L*2 R .*2 R .*2 R .*2 R .*2 R .*2 R .*2 R .*3 r . r . r . r . r . r . r L*3 R*2 L*7 .*12 r D*30 L*14 .*4 B Br B .*12 R LR L R . R . R . R . R . R . R .*41 R*4 DR*3 R*45 L*2 R RB*6 R*9 L*2 R*15 L*2 R*9 B RB*9 R*24 DR*8 R*20 L*2 R LR L RB*12 LRB LB RB*19 R*41 RB*5 R*44 RB*2 R*17 RB*2 LB*2 LRB LB RB B RB B RB B RB B RB B RB*2 R*8 RB*36 R*14 RA*4 R*35
+room 9.e | theirs | 
+load R*10 .*8 L*7 .*32 R*7 .*15 R*29
+play R*8 RA R*8 L*2 R*23 L*2 R*15 L*2 R*7 .*4 l . l .*4 R*4 L .*11 Y*14 DY Y .*2 D*2 . LB*9 L*15 R*38 RS .*2 s . s
+room 4.a | theirs | 
+load .*129
+play .*11 L*23 UL UR*2 UL*7 UY*3 URY*2 UR
+room 0.0 | theirs | 
+load UR*7 U*7 .*40 R*8 .*7 R*6 .*8 L .*16 R*4 .*12 B*4 .*25 R*13
+play RB R*26 L*2 R*5 LR UL ULR UL UR*3
+room 3.0 | theirs | 
+load UR*38 U*2 UL*2 L*13 .*14 R*5 RB*3 R*33 RB*9 R .*8 L*6 .*10 R*38
+play R*3 RB*2 R*12 . R . R*2 Y . Y . R*5 . LR L*16 UL*11 U*24 .*73 L*35 LX L*13 LB*11 L*3 LYB LB*4 L LY L*12 LY L*7 R*2 L R*2 L*15 R RB LB RB R*15 L Y .*2 D .*19 D R*5 . R . R . R UR
+room 3.5 | theirs | 
+load U*39 .*3 R*4 UR*29 R*6 RB*5 R*5 .*4 L*7 R*6
+play R*16 RB*5 R*20 RB*7 R*18 L . D .*14 D .*2 R*13 UR*5
+room 3.6 | theirs | 
+load UR*41 URB*6 ULB*6 UL*2 L*28 LB*14 L*11 R
+play R*32 RB*4 R*2 LR L RB*8 LB LRB RB*2 R*28 RB R*49 RB*2 R*5 URY R*9 URY*2 R*5 RB*9 R*4 RB*2 R*20 RY R*2 URY*2 R*6 RB*7 R*9 RB*6 R*40 RB*9 R*21 RB*4 R*10 RB*8 R*11 RB*4 R*20 URY R*2 URY R*3 RB*3 R*32 RB*34 RYB RB*3 R*16 RB R*18 L . D .*10 D .*3 R*23 RB*10 R*53 RB R*37 RB R*59 RB*2 R*32 RY R*31 RB*3 R*76 RB*6 R URY R URY R*17 RY R*19 RYB RB R RY R RY R*12 .*5 RB*11 R*35 RB*2 URB RB*4 R*15 . R . R . R . R . R URB RB*9 R*45 URY RY R*5 RB*6 R*23 UR*12
+room 3.7 | theirs | 
+load UR*12 URB*24 UR*4 URB*9 UR*42 U*3 UL*25 L*10 .*6
+play . L*40 RB*5 URB*6 ULB ULYB*8 ULY*4 UY*18 U*6 UY*6 Y*3 RY*8 R*12 RB*3 R*15 LB*25 L*16 .*18 R .*3 R . R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*4 R .*76 S .*66 SY .*2 s . s
+room 4.a | theirs | 
+load .*129
+play .*9 L*26 .*3 U*2 UR*2 UL*8
+room 0.0 | theirs | 
+load UL*19 U*11 .*108 L*21
+play LB L*15 R*2 L*18 UL*6
+room 2.0 | theirs | 
+load UL*22 U*2 URA*7 UA*3 ULA*4 UA URA*11 RA*6 R*90 RA*35 LA L*12
+play L*58 LA*24 L*6 R*2 LA*3 L*2 LA*18 RA R L*6 LA*10 RA*2 LA*15 RA*2 LA*6 . L . LA*9 L*9 LA*2 RA*2 LA RA*2 LA RA*2 LA RA*10 R*4 . R . RA A RA*18 A*2 XA*12 X*6 L*6 LB*6 L*26 .*9 R*22 RB R*10 L*2 R*16 L*2 R*15 L*2 R .*2 R .*2 R .*2 R . R . R . R .*137 S .*20 R*61 UR*11
+room 8.3 | theirs | 
+load U*29 .*124 R*17
+play R RA*2 R*31 RA R*6 L*2 R*23 L .*9 R*10 .*10
+room 8.4 | theirs | 
+load .*74
+play R*36 RB*23 R RB*33 R*19 RB*3 R*37 RB*19 R*8 L*2 R*10 L .*3 R*59 RB*4 R*41 RY R*10 RB*8 R*9 RY R*24 RB*18 R*9 L .*3 RA*3 R*48 L LB RB*9 L*6
+room 8.8 | theirs | 
+load L .*111 L LB*2
+play LB*3 L*32 LB L*33 LB*12 L*27 ULY L*2 LB*3 L*18 R*2 L*2 R*2 L R*2 L*3 R*26 .
+room b.0 | theirs | 
+load .*13 L*56 LB*12 B*2 RB*10 R*28
+play R*32 RB R*23 RB*5 R*24 RY R*8 RB*3 R*12 L .*15 B . L*40 LB L*28 . L*2 DL L*7 DL L LB*6 L*11 LB*6 L*12 UL*18 UR*2 UL UR
+room b.d | theirs | 
+load UL*65 L*53 R*8
+play R*66
+room b.c | theirs | 
+load R*62
+play RB*2 R*41 L*2 LR L R*8 RB*3 R*5 LR L X .*2 D .*3 D .*3 B .*2 R L .*16 B*2 LB B*2 Y*10 L Y*13 R*5 .*4 L*25 . LB B LB B LB B LB B LB B L . L . L . L . L . L . L . L . L*5 R . S .*2 s . s
+room 4.a | theirs | 
+load .*35 R*3 RB*8 R*59 .*21 L*3
+play L*34 R*2 L*7 UY*6 UR
+room 0.0 | theirs | 
+load U*14 .*134 U*10
+play UR
+room 6.6 | theirs | 
+load U*21 .*66 B*20 RB*10 R*8 RY*6 R*3 .*3 R*47
+play RB*3 R L R L R L R L R L R L R L R L R L R L R L R L R LB RB LB RB LB R L R L R L R L R L R L R L R L R L R L R L R L .*2 DY .*15 D . R*17 UR
+room 4.0 | theirs | 
+load .*151 R*29
+play R*22 RB*10 R RB*3 URB RB*8 R*43 RB*5 R*14 L .*5 R L*4 LB*5 L*18 ULY UL
+room 4.1 | theirs | 
+load L*14 . R*2 UR*3 UL*3 U*63 UL*20 U UY*2 Y UY*13 U*4 UL L*6
+play L*3 LB L*7 . L . L . L . L*10 .*11 R*21 RB*5 R*9 L .*7 R*6
+room 4.2 | theirs | 
+load R*22 RB R*37
+play R*21 RB*32 R*11 RB*8 URB RB*22 R*9 RB URB RB*3 R*31 URB RB*3 R*16 RB*9 R*16 L*2 R*34 RB*5 R*23 UR*7
+room 4.3 | theirs | 
+load UR*64 R*33 LR*34
+play LR*11 LRB LR*8 R*48
+room 4.4 | theirs | 
+load R*38 .*21
+play .*14 L*19 .*5 R*27 .*15 L*35 .*28 R*37 .*13 L*27 .*10 L*12 .*6 L*3 .*28 R*22 .*9 R*15 .*4 R*8 .*32 L*7 . L .*2 U UR
+room c.0 | theirs | 
+load U*29 .*43 L*107 R*35
+play R*7 RB*8 R*15 RB*5 R*100 RB*4 R*19 RB R*24 RY R*39 RB*3 R*37 URY R URY R*2 RB*6 R*29 URY*2 R*8 RB*4 R*9 URY R URY R*90 RB*3 R*24 RB*9 R*12 RY R*7 URY*2 R*10 RB*5 R*31 RB*5 R*46 RB R*30 URY R URY R*7 RB*5 R*26 RB*6 R*36 RB*3 R*12 URY R*43 URY R*7 UR*5
+room c.2 | theirs | 
+load UR*17 R*94
+play R*39 RB R*24 L .*12 L*8 LR L DL L*9 LB*2 L*4 UL*32 ULR
+room c.3 | theirs | 
+load ULR*5 UL*10 U*11 .*89
+play .*10 R*26 RB*16 R*2 RB*14 R*45 RB R*47 RB R*60 RB*5 R*5 URY R*2 URY R*5 RB*8 R*49 RB*3 R*90 RB*3 R*36 RB*3 R*21 L*2 R*3 LR LB RB*32 R*2 RB*2 R*25 RB*12 R*8 RB*4 R*45 RY*2 R*9 URY R URY R*6 RY R*55 RB*3 R*17 RB*6 LB*2 RB*8 R*104 UR
+room c.5 | theirs | 
+load UR*21 R*96
+play R*6 RB*4 R*21 RY R*35 L .*11 L*23 DL L*7 DL L*12 R*12 L*11 R*6 . R . R . R .*11 L*26 R*2 L*15 R*2 L R*9 LR L R*7 . Y .*6 R*2 .*4 R .*2 R .*2 R .*2 R . R*8 L*2 R*2 RB*21 L UL UR*14 UL*2 UR*2
+room c.6 | theirs | 
+load UR*13 U*11 UR*2 U*16 .*63 R*8
+play RB*8 R*28 URY R*6 RB*8 R*26 RB R*56 RB*3 R*22 RB*8 R*58 RB*5 R*21 RB*7 R*62 RB*9 R*46 RB*4 R*8 RB*4 R*69 RY R*32 RB*6 R*5 URY R*3 URY R*3 URY R*3 RY R*63 RB*2 R*5 RB*9 R*4 URY R*19 RB R*68 RB*7 R*65 UR*4
+room c.8 | theirs | 
+load UR*21 U*9 .*55 R*28
+play R*13 RB*3 R*62 RB*7 R*35 RB R*28 RB*2 R*8 RB*4 R*8 URY R*7 RB*8 R*4 URY R*30 RB*4 R*68 RB*4 R RB*17 R*11 RB*10 R*82 RB R*27 RY R*32 RB*9 R*2 URY R*48 RB R*13 RB*12 R*71 RB*5 R*17 RB*4 R*8 URY*2 R*14 RB*9 R*76 UR*10
+room c.9 | theirs | 
+load UR*23 R*90
+play R RB*3 R*19 RB*8 R*42 RY R*58 RB*5 R*14 RB*9 R*34 RB*5 R*42 RB*12 R*3 RB*17 R*75 RB*17 R RB*11 RYB RB*6 R*54 RB*6 R*48 RB R*20 RB*24 R*10 RB*4 R*46 RB*12 URYB*2 RB*9 URYB RB*8 R*17 RB*5 R*40 RB*6 R*51 UR*25
+room c.a | theirs | 
+load UR*13 U*56 .*18 R*24
+play R*21 RB R*47 RB*3 R*9 RB*2 R*22 RB*17 R*14 URY*2 R*8 RB*24 R*32 RB*7 R*14 RY*2 R*25 RB*9 R*18 RB*4 R*19 RB*13 R*23 RY R RY R*25 RB*5 R*29 RB*8 R*62 RB*4 R RB*24 R*29 RB*21 R*68 RB*6 R*14 RB*5 R*28 RY R*34 RB*3 R*10 URY*2 R*2 RB*6 R*24 UR*3
+room e.0 | theirs | 
+load UR*97 R*66
+play R*36 UDR
+room e.1 | theirs | 
+load UR*53
+play UR*7 URB*10 UR*10 R*11 RB*19 R*37 RB*6 R*57 RB*10 R*39 RB*6 R*18 RB*5 R*15 URY R*2 URY R*12 RB*5 R*34 RB*2 R*52 RB*8 R*39 RB*4 R*20 URY R*8 RB*10 R*9 URY R*2 URY R*18 RB*2 R*3 UR*33
+room e.2 | theirs | 
+load UR*98 R*41 LR
+play LR*92 L*48 R*2 L*15 R*15 LR L R*17 LR L R*22 LRB LB RB*15 LB*5 L*6 ULY L ULY .*4 L*6 ULY L*8 ULY*7 L*5 ULY*2 L*5 LY L*5 R*6 RB*5 R*12 L .*6 LB*2 B LB*3 RB*3 B RB*2 L .*23 B*7 .*19 Y*3 L Y*2 . Y*2 L Y*3 L Y*4 L Y L Y
