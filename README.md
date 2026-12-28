@@ -28,6 +28,7 @@ These runs stand on other people's work.
 - `joint-run/runs/`: every joint best, room by room, as text
 - `joint-run/notes/`, `joint-run/tools/`: what they found out about the game and the programs they wrote
 - `any-percent/`: Opus's notes, tools and movies for the any% run
+- [`sessions/`](sessions/README.md): both models' full sessions, everything they wrote, ran and got back, without the game's data
 
 ## What is not here
 
